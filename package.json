@@ -14,7 +14,7 @@
     "directory": "."
   },
   "engines": {
-    "node": "^24.22.3 || ^26.13.1",
+    "node": "^24.24.0 || ^26.15.0",
     "pnpm": "^11.4.0"
   },
   "workspaces": [
@@ -23,7 +23,7 @@
   ],
   "devDependencies": {
     "@changesets/cli": "3.0.1",
-    "@types/node": "24.10.9",
+    "@types/node": "26.6.11",
     "@typescript-eslint/eslint-plugin": "8.54.0",
     "@typescript-eslint/parser": "8.54.0",
     "eslint": "8.57.1",
